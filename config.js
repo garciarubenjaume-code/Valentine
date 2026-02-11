@@ -34,7 +34,7 @@ const CONFIG = {
             nextBtn: "Siguiente 🖤"                                         // Text for the next button
         },
         third: {
-            text: "¿Me harías el placer de ser mi San Valentín este 2025? 🌹", // The big question!
+            text: "¿Me harías el placer de ser mi San Valentín este 2026? 🌹", // The big question!
             yesBtn: "SI!",                                             // Text for "Yes" button
             noBtn: "No :("                                                 // Text for "No" button
         }
